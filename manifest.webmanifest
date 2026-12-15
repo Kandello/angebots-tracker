@@ -1,0 +1,19 @@
+{
+  "name": "AngebotsTracker · Region Hannover",
+  "short_name": "AngebotsTracker",
+  "description": "Wochenangebote für Supermärkte & Discounter in der Region Hannover – auch offline nutzbar.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f1f5fb",
+  "theme_color": "#1e45b2",
+  "lang": "de",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
